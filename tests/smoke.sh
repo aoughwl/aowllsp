@@ -11,7 +11,7 @@ set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BIN="${AOWLLSP:-$ROOT/bin/aowllsp.exe}"
 AOWLMONY_ROOT="${AOWLMONY_ROOT:-$HOME/dev/toolchain/aowlmony/root}"
-JSONREF="${AOWLJSONREF:-$HOME/dev/jsonref/src}"
+JSONREF="${AOWLJSONREF:-$HOME/dev/std/jsonref/src}"
 COMPILER="$AOWLMONY_ROOT/bin/aowlmony.exe"
 if command -v cygpath >/dev/null 2>&1; then
   export AOWLMONY_ROOT="$(cygpath -w "$AOWLMONY_ROOT")"; JSONREF="$(cygpath -m "$JSONREF")"

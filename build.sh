@@ -4,7 +4,7 @@
 #   bash build.sh
 #
 # Overrides: AOWLMONY_ROOT (toolchain root; default ~/dev/toolchain/aowlmony/root),
-#            AOWLJSONREF   (jsonref src dir; default ~/dev/jsonref/src).
+#            AOWLJSONREF   (jsonref src dir; default ~/dev/std/jsonref/src).
 #
 # The compiler writes its exe into nimcache/<hash>/ and exits 0 even when it
 # produced nothing, so "no exe found" is the failure signal. The cached exe is
@@ -13,7 +13,7 @@
 set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 AOWLMONY_ROOT="${AOWLMONY_ROOT:-$HOME/dev/toolchain/aowlmony/root}"
-JSONREF="${AOWLJSONREF:-$HOME/dev/jsonref/src}"
+JSONREF="${AOWLJSONREF:-$HOME/dev/std/jsonref/src}"
 COMPILER="$AOWLMONY_ROOT/bin/aowlmony.exe"
 [[ -x "$COMPILER" ]] || { echo "build.sh: no compiler at $COMPILER" >&2; echo BUILD-FAIL; exit 1; }
 [[ -d "$JSONREF" ]] || { echo "build.sh: no jsonref dir at $JSONREF" >&2; echo BUILD-FAIL; exit 1; }

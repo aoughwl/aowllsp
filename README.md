@@ -81,7 +81,7 @@ bash tests/smoke.sh    # builds the aowlmony test client and runs one scripted s
 
 `build.sh` runs `aowlmony.exe c -d:release --path:<jsonref> --path:src aowllsp.aowl`
 with `AOWLMONY_ROOT` set (defaults: `~/dev/toolchain/aowlmony/root`,
-`~/dev/jsonref/src`; override with `AOWLMONY_ROOT` / `AOWLJSONREF`). To enable the
+`~/dev/std/jsonref/src`; override with `AOWLMONY_ROOT` / `AOWLJSONREF`). To enable the
 optional features, copy `aowllens.exe` / `aowlsuggest.exe` / `aowlfmt.exe` into
 `bin/`.
 
